@@ -1,3 +1,5 @@
+<p align="center"><img src="images/icone.png" width="140" alt="Icône de MicShift"></p>
+
 <h1 align="center">MicShift</h1>
 <p align="center"><b>Changez de micro sans changer de micro.</b><br>
 Chant, studio, guitare électrique et acoustique. Plugin VST3 et AU, et application autonome, pour macOS et Windows.</p>
@@ -8,7 +10,7 @@ Chant, studio, guitare électrique et acoustique. Plugin VST3 et AU, et applicat
 MicShift transforme le son de votre micro ou de votre guitare pour le rapprocher d'un autre. Il n'ajoute **aucune latence** et
 demande très peu au processeur : moins de 1 % d'un cœur sur un Mac M4.
 
-> **Version d'essai.** Les guitares ont été mises au point en jouant. Les micros chant et studio ont été contrôlés par la mesure,
+> **À savoir.** Les guitares ont été mises au point en jouant. Les micros chant et studio ont été contrôlés par la mesure,
 > pas encore à l'oreille. Vos retours sont les bienvenus dans [Issues](https://github.com/BobFredGard/MicShift/issues).
 
 ## Chant et studio
