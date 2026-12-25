@@ -8,10 +8,10 @@ Chant, studio, guitare électrique et acoustique. Plugin VST3 et AU, et applicat
 ![Une guitare de type Stratocaster, positions manche et milieu](images/guitare.jpg)
 
 MicShift transforme le son de votre micro ou de votre guitare pour le rapprocher d'un autre. Il n'ajoute **aucune latence** et
-demande très peu au processeur : moins de 1 % d'un cœur sur un Mac M4.
+demande très peu au processeur : environ 1 % d'un cœur sur un Mac M4. Ce qui est éteint n'est pas calculé.
 
 > **À savoir.** Les guitares ont été mises au point en jouant. Les micros chant et studio ont été contrôlés par la mesure,
-> pas encore à l'oreille. Vos retours sont les bienvenus dans [Issues](https://github.com/BobFredGard/MicShift/issues).
+> pas encore à l'oreille. Les amplis acoustiques et les réverbs sont nouveaux. Vos retours sont les bienvenus dans [Issues](https://github.com/BobFredGard/MicShift/issues).
 
 ## Chant et studio
 
@@ -44,14 +44,31 @@ Ce sont des types de micros, pas des copies de modèles précis.
 Six modèles : Dreadnought, Folk, Jumbo, Parlor, Classique et Flamenca, à partir d'une guitare électrique ou d'un piézo. Dosez le
 piézo et le micro, déplacez le micro, réglez la caisse, l'attaque et la tenue.
 
+### Deux amplis acoustiques
+
+![Ampli acoustique, baffle et deux micros](images/ampli.jpg)
+
+- **Studio 60A**, avec son filtre Couleur, et **Stage 120A**, avec un anti-larsen réglable.
+- **Baffle** : faites glisser chaque micro du centre au bord du haut-parleur, et tirez son extrémité pour l'incliner.
+- **Stéréo** : deux micros ou deux enceintes, avec un retard jusqu'à 30 ms d'un côté ou de l'autre.
+
 ## Gate, égaliseurs et compresseurs
 
 | Égaliseur | Compresseur |
 |---|---|
 | ![Égaliseur passif à lampes](images/eq.jpg) | ![Compresseur FET](images/compresseur.jpg) |
 
-Un gate, deux égaliseurs (moderne, passif à lampes, console à transistors) et deux compresseurs (optique, FET, vari-mu, bus VCA,
+Trois gates (moderne, Gate 241, extracteur de source), deux égaliseurs (moderne, passif à lampes, console à transistors) et deux compresseurs (optique, FET, vari-mu, bus VCA,
 moderne). **Faites glisser les blocs** en bas de la fenêtre pour changer leur ordre.
+
+## Réverb
+
+| OSS-3 | Numérique vintage |
+|---|---|
+| ![Réverb OSS-3](images/reverb.jpg) | ![Réverb numérique vintage](images/reverb-vintage.jpg) |
+
+Quatre réverbs : **OSS-3**, **Numérique vintage** à six programmes, **Plaque d'acier** et **Écho-réverb**, avec 63 préréglages. Elles
+servent au chant, au studio et aux guitares acoustiques ; sur une guitare électrique, la réverb vient plutôt de votre ampli.
 
 ## Bien démarrer avec une guitare
 
