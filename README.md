@@ -70,6 +70,15 @@ moderne). **Faites glisser les blocs** en bas de la fenêtre pour changer leur o
 Quatre réverbs : **OSS-3**, **Numérique vintage** à six programmes, **Plaque d'acier** et **Écho-réverb**, avec 63 préréglages. Elles
 servent au chant, au studio et aux guitares acoustiques ; sur une guitare électrique, la réverb vient plutôt de votre ampli.
 
+## Préréglages
+
+![Liste des préréglages de guitare acoustique](images/prereglages.jpg)
+
+- **36 sons prêts à jouer** : 18 pour guitare électrique, 18 pour guitare acoustique, avec leurs amplis, compresseurs et réverbs.
+- **Les vôtres** : cliquez sur le nom en haut de la fenêtre, donnez un nom à votre son et enregistrez. Vous pouvez ensuite le
+  renommer, le remplacer ou le supprimer. Les flèches ‹ et › passent d'un son à l'autre.
+- **Ma guitare branchée** : gardez le type et la calibration de chacune de vos vraies guitares. Changer de son n'y touche pas.
+
 ## Bien démarrer avec une guitare
 
 1. Dans **Guitare d'origine**, choisissez le type de la vôtre et **la position du sélecteur que vous utilisez vraiment**. C'est le
