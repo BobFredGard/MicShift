@@ -50,7 +50,8 @@ piézo et le micro, déplacez le micro, réglez la caisse, l'attaque et la tenue
 
 - **Studio 60A**, avec son filtre Couleur, et **Stage 120A**, avec un anti-larsen réglable.
 - **Baffle** : faites glisser chaque micro du centre au bord du haut-parleur, et tirez son extrémité pour l'incliner.
-- **Stéréo** : deux micros ou deux enceintes, avec un retard jusqu'à 30 ms d'un côté ou de l'autre.
+- **Stéréo** : deux micros ou deux enceintes, avec un retard jusqu'à 30 ms d'un côté ou de l'autre. La manette **Timbre**
+  donne au côté décalé un son différent, pour une stéréo plus large et mieux équilibrée.
 
 ## Gate, égaliseurs et compresseurs
 
