@@ -77,6 +77,7 @@ servent au chant, au studio et aux guitares acoustiques ; sur une guitare élect
 - **36 sons prêts à jouer** : 18 pour guitare électrique, 18 pour guitare acoustique, avec leurs amplis, compresseurs et réverbs.
 - **Les vôtres** : cliquez sur le nom en haut de la fenêtre, donnez un nom à votre son et enregistrez. Vous pouvez ensuite le
   renommer, le remplacer ou le supprimer. Les flèches ‹ et › passent d'un son à l'autre.
+- **Chaque mode a ses réglages** : chant, studio, guitare et acoustique sont séparés, et votre projet garde les quatre.
 - **Ma guitare branchée** : gardez le type et la calibration de chacune de vos vraies guitares. Changer de son n'y touche pas.
 
 ## Bien démarrer avec une guitare
